@@ -1,0 +1,19 @@
+LEGENDA - Circle Plot
+
+X1   = mes
+X2   = id_regiao
+X3   = faixa_quantidade
+X4   = tempo_desde_ultima_compra
+X5   = dolar
+X6   = selic
+X7   = ipca
+X8   = id_cnae
+X9   = faixa_faturamento_anual
+X10  = faixa_idade_empresa
+X11  = faixa_n_lojas
+X12  = faixa_n_funcionarios
+X13  = faixa_capital_social
+X14  = porte
+X15  = nivel_atividade
+X16  = faixa_total_produtos
+X17  = faixa_percentual_faturamento
