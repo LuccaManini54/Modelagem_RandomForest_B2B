@@ -1,13 +1,12 @@
 Este projeto compara três abordagens diferente para predição de classes de desconto em negociações comerciais. O objetivo é realizar um estudo comparativo buscando o melhor equilíbrio entre desempenho preditivo e interpretabilidade do modelo.
 
-Estrutura do Repositório
+# Estrutura do Repositório
 
-
-├── Baseline/           # Modelo com todas as features
-├── Pearson/           # Modelo com Redução por Correlação de Pearson
-└── PCA/               # Redução por PCA
-    ├── ModeloPCA/     # Modelo final com PCA
-    └── pre_analisePCA/ # Análise exploratória do PCA
+• Baseline/           # Modelo com todas as features
+• Pearson/           # Modelo com Redução por Correlação de Pearson
+• PCA/               # Redução por PCA
+  • ModeloPCA/       # Modelo final com PCA
+  • pre_analisePCA/  # Análise exploratória do PCA
 
 Modelo
 Algoritmo: Random Forest Classifier
