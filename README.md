@@ -1,4 +1,4 @@
-Este projeto compara três abordagens distintas para predição de classes de desconto em transações comerciais. O objetivo é determinar qual estratégia de redução de dimensionalidade oferece melhor equilíbrio entre desempenho preditivo e interpretabilidade do modelo.
+Este projeto compara três abordagens diferente para predição de classes de desconto em negociações comerciais. O objetivo é realizar um estudo comparativo buscando o melhor equilíbrio entre desempenho preditivo e interpretabilidade do modelo.
 
 Estrutura do Repositório
 
@@ -17,3 +17,20 @@ Validação
 Método: Validação cruzada estratificada
 Folds: 10
 Métricas: Acurácia, Precisão, Recall, F1-Score
+
+# Bibliotecas e módulos utilizados no projeto
+
+# Manipulação de dados
+import pandas as pd
+import numpy as np
+
+# Machine Learning
+from sklearn.preprocessing import MinMaxScaler
+from sklearn.decomposition import PCA
+from sklearn.model_selection import train_test_split, cross_val_score
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, confusion_matrix
+
+# Visualização
+import matplotlib.pyplot as plt
+import seaborn as sns
